@@ -3,10 +3,7 @@
 A locked-down build of the [Harper](https://github.com/Automattic/harper) grammar checker for Obsidian. It is made for
 people who keep their plugin folders read-only and want web access blocked in the plugin's own code.
 
-This is an unofficial modification. It is not affiliated with or endorsed by Automattic or the Harper project. Harper
-is already offline and private, and most people should use the
-[official plugin](https://github.com/Automattic/harper-obsidian-plugin). Please don't report problems with this build
-to the Harper project.
+This is an unofficial modification. It is not affiliated with or endorsed by Automattic or the Harper project.
 
 ## Why it exists
 
@@ -79,19 +76,6 @@ words are kept, because they are in your vault.
 - **It is pinned to Harper 3.4.0.** Later fixes are not included, and a newer release needs a fresh review.
 - Single words inside code blocks in the dictionary note count as words.
 - Desktop only.
-
-## Testing
-
-Tests ran in Chromium on Linux, with no network route and with stand-ins for Obsidian's and CodeMirror's APIs.
-
-- **Harper 3.4.0, unmodified:** no connection attempts seen during use and about 5 minutes idle.
-- **Earlier builds of this project:** no connection attempts seen, including about 5 minutes idle on the first build.
-  Hostile HTML and dictionary notes were also tried. Bugs found along the way were fixed.
-- **The current build:** includes later fixes to starting, stopping and dictionary handling that have not been through
-  those tests. It has had brief everyday use in Obsidian on macOS.
-
-This is not a professional security audit, and tests cannot show that no bugs remain. The code and the reviews were
-done largely with AI assistance. Read the source before you rely on it: everything added is in `src/` and `build.py`.
 
 ## License
 
