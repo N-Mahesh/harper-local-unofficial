@@ -1,0 +1,31 @@
+{
+  "useWebWorker": true,
+  "lintEnabled": true,
+  "dialect": 0,
+  "delay": 750,
+  "skipFolders": ["Templates", "Archive"],
+  "lintSettings": {
+    "LongSentences": false,
+    "FillerWords": false,
+    "Hedging": false,
+    "DiscourseMarkers": false,
+    "BoringWords": false,
+    "AvoidContractions": false,
+    "Dashes": false,
+    "UseTitleCase": false,
+    "UseEllipsisCharacter": false,
+    "NoFrenchSpaces": false,
+    "SpelledNumbers": false,
+    "ExpandTimeShorthands": false,
+    "ExpandMemoryShorthands": false,
+    "ExpandBecause": false,
+    "ExpandWith": false,
+    "ExpandWithout": false,
+    "Excellent": false,
+    "Freezing": false,
+    "Starving": false,
+    "Gonna": false,
+    "Gotta": false,
+    "Wanna": false
+  }
+}

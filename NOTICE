@@ -1,0 +1,10 @@
+Harper Local (unofficial)
+
+This project modifies Harper (https://github.com/Automattic/harper), version 3.4.0.
+Harper is Copyright 2024 Automattic Inc. and licensed under the Apache License, Version 2.0.
+
+The build script produces a modified copy of Harper's released main.js. Every modification
+is made by build.py and the files in src/, and is described in README.md. The changes in
+this repository are offered under the same license.
+
+This project is not affiliated with or endorsed by Automattic or the Harper project.

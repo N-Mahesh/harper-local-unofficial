@@ -1,0 +1,10 @@
+{
+  "id": "harper-local",
+  "name": "Harper Local",
+  "version": "3.4.0",
+  "minAppVersion": "1.7.7",
+  "description": "Local-only build of Harper: offline grammar checking, web access blocked, dictionary kept in a vault note.",
+  "author": "Elijah Potter (Harper), modified locally",
+  "authorUrl": "https://github.com/Automattic/harper",
+  "isDesktopOnly": true
+}

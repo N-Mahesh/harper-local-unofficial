@@ -1,0 +1,5 @@
+upstream/
+dist/
+.DS_Store
+__pycache__/
+settings.local.json
