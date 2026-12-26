@@ -67,16 +67,6 @@ Then turn on **Harper Local** in Settings → Community plugins. On Linux, use `
 To update or change settings, quit Obsidian, remove the `harper-local` plugin folder, and install again. Your saved
 words are kept, because they are in your vault.
 
-## Limits
-
-- **The network guard is a safety net, not a sandbox.** It cannot block dynamic `import()`, or `window.fetch` on the
-  page. For a firm guarantee, use a firewall or another control outside Obsidian.
-- **A read-only folder does not restrict a running plugin.** It only protects the plugin's files. If the `.obsidian`
-  folder around it is writable, the whole plugins folder could still be swapped.
-- **It is pinned to Harper 3.4.0.** Later fixes are not included, and a newer release needs a fresh review.
-- Single words inside code blocks in the dictionary note count as words.
-- Desktop only.
-
 ## License
 
 [Apache License 2.0](LICENSE), the same as Harper. See [NOTICE](NOTICE).
